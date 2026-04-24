@@ -588,6 +588,9 @@ const MapStyles = styled.div`
 `;
 
 export default function About({ data }) {
+  if (typeof window !== 'undefined') {
+    console.log('deploy-check: 2026-04-24');
+  }
   // set graphql to start at nodes for mapping
   const about = data.about.nodes;
   // set modal reference
